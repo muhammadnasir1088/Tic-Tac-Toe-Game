@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+
+<main class="game-container">
+
+  <div class="top-label">✦ THE ULTIMATE GAME ✦</div>
+
+  <h1>TIC <span>TAC</span> TOE</h1>
+  <p class="subtitle">Think Smart. Play Better. Win Big.</p>
+
+  <div class="mode-buttons">
+    <button id="pvp" class="mode-btn active">👥 2 Players</button>
+    <button id="cpu" class="mode-btn">🤖 Vs Computer</button>
+  </div>
+
+  <div class="scoreboard">
+    <div class="score-card x-card">
+      <span>PLAYER X</span>
+      <strong id="scoreX">0</strong>
+    </div>
+
+    <div class="score-card draw-card">
+      <span>DRAWS</span>
+      <strong id="scoreDraw">0</strong>
+    </div>
+
+    <div class="score-card o-card">
+      <span id="playerOLabel">PLAYER O</span>
+      <strong id="scoreO">0</strong>
+    </div>
+  </div>
+
+  <div class="turn-box">
+    <span class="turn-dot"></span>
+    <h2 id="status">Player X's Turn</h2>
+  </div>
+
+  <div class="board" id="board">
+    <button class="cell"></button>
+    <button class="cell"></button>
+    <button class="cell"></button>
+    <button class="cell"></button>
+    <button class="cell"></button>
+    <button class="cell"></button>
+    <button class="cell"></button>
+    <button class="cell"></button>
+    <button class="cell"></button>
+  </div>
+
+  <div class="main-actions">
+    <button id="newGame" class="new-btn">＋ New Game</button>
+    <button id="resetScores" class="reset-btn">↻ Reset Scores</button>
+  </div>
+
+  <div class="bottom-actions">
+    <button id="sound">🔊 Sound ON</button>
+  </div>
+
+  <p class="footer">Developed By Ayyan Nasir & Ammar Ali </p>
+
+</main>
+
+<div id="result" class="result hidden">
+  <div class="result-box">
+    <div class="trophy">🏆</div>
+    <h2 id="resultText">Player X Wins!</h2>
+    <p>Fantastic Performance!</p>
+    <button id="playAgain">▶ Play Again</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
